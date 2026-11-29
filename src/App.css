@@ -10,6 +10,9 @@ input{
     padding-top:10px;
     padding-bottom:10px;
 }
+textarea{
+    border-radius:10px;
+}
 .addcomp{
     background-color:rgba(170, 234, 98, 0.2);
     backdrop-filter:blur(6px);
