@@ -1,0 +1,24 @@
+body{
+    background-image:linear-gradient(rgba(252, 125, 195, 0.4), rgba(83, 121, 232, 0.2)), url('./assets/Screenshot\ 2026-11-25\ 170606.png');
+    background-repeat:no-repeat;
+    background-size:100% 100%;
+    min-height:100vh;
+    width:100%;
+}
+input{
+    border-radius:10px;
+    padding-top:10px;
+    padding-bottom:10px;
+}
+.addcomp{
+    background-color:rgba(170, 234, 98, 0.2);
+    backdrop-filter:blur(6px);
+    opacity:0.85;
+    border-radius:20px;
+}
+.navbar{
+    background-color:rgba(151, 186, 111, 0.7);
+    backdrop-filter:blur(6px);
+    opacity:1;
+    border-radius:20px;
+}
