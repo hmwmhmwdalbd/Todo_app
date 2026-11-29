@@ -44,9 +44,8 @@ console.log(tasks.enddate);
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
             />
-            <input
+            <textarea
                 className='col-12'
-                type="text"
                 placeholder="Description"
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
