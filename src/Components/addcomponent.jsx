@@ -71,7 +71,7 @@ console.log(tasks.enddate);
                      <div className="d-flex flex-row justify-content-between align-items-end ">
                           <button type="submit" className=' col-lg-3 col-md-7 col-sm-9 rounded-circle d-flex align-items-center justify-content-center fs-3 ' style={{position:"relative",left:"50%",transform:"translateX(-50%)",width:"45px",height:"45px",backgroundColor:"#b4eb2a"}}>+</button>
                         <NavLink to='/outlet'>
-                        <button className="rounded-pill w-auto px-2 py-1" style={{position:"relative",left:"40%"}}>See tasks</button>
+                        <button className="Display_button rounded-pill w-auto px-2 py-1" style={{position:"relative",left:"40%",backgroundColor:"#b8e36f"}}>See tasks</button>
                         </NavLink>
                      </div>
           
